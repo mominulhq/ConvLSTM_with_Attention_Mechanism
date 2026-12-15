@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "ConvLSTM with Attention Mechanisms"
+type: software
+authors:
+  - family-names: Haque
+    given-names: Md. Mominul
+repository-code: "https://github.com/mominulhq/ConvLSTM_with_Attention_Mechanism"
+license: MIT
+keywords:
+  - convlstm
+  - attention
+  - squeeze-and-excitation
+  - video classification
+  - physiotherapy exercise classification
+preferred-citation:
+  type: conference-paper
+  title: "Physiotherapy Exercise Classification by Exploring Knowledge Distillation with Attention Modules"
+  authors:
+    - family-names: Hossain
+      given-names: Manik
+      affiliation: "Stamford University Bangladesh"
+    - family-names: Siraj
+      given-names: Sumaiya Binte
+      affiliation: "Stamford University Bangladesh"
+    - family-names: Haque
+      given-names: Md. Mominul
+      affiliation: "Stamford University Bangladesh"
+    - family-names: Song
+      given-names: Gihun
+      affiliation: "LG Electronics, South Korea"
+    - family-names: Ryu
+      given-names: Byungyong
+      affiliation: "MetaLearn Corporation, South Korea"
+    - family-names: Bin Iqbal
+      given-names: Md. Tauhid
+      affiliation: "Stamford University Bangladesh"
+  collection-title: "2023 International Conference on Next-Generation Computing, IoT and Machine Learning (NCIM)"
+  conference:
+    name: "2023 International Conference on Next-Generation Computing, IoT and Machine Learning (NCIM)"
+    city: Gazipur
+    country: BD
+    date-start: 2023-06-16
+    date-end: 2023-06-17
+  publisher:
+    name: IEEE
+  start: 1
+  end: 11
+  year: 2023
+  doi: "10.1109/NCIM59001.2023.10212747"
+  url: "https://ieeexplore.ieee.org/abstract/document/10212747"
